@@ -3,3 +3,8 @@ Primera modificación
 Segunda modificación
 Tercera modificación
 Cuarta modificación
+<<<<<<< HEAD
+=======
+Quinta modificación
+Sexta modificacion
+>>>>>>> 5e65755 (Hecha sexta modificacion)
