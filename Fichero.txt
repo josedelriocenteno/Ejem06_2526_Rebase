@@ -1,1 +1,7 @@
+<<<<<<< HEAD
 Primera modificación
+=======
+Primera modificación
+Segunda modificación
+Tercera modificación
+>>>>>>> ba1abd8 (Tercera modificacion)
